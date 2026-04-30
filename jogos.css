@@ -1,31 +1,32 @@
 body {
-  font-family: Arial;
+  font-family: Arial, sans-serif;
+  margin: 0;
   background: #f4f4f4;
   text-align: center;
-  margin: 0;
 }
 
-/* MENU */
-.menu {
+/* HEADER */
+header {
   background: #222;
+  color: white;
   padding: 15px;
 }
 
-.menu ul {
-  list-style: none;
-  display: flex;
-  justify-content: center;
-  gap: 30px;
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
 }
 
-.menu a {
+/* MENU */
+nav a {
   color: white;
   text-decoration: none;
+  margin: 0 15px;
   font-weight: bold;
 }
 
-.menu a:hover,
-.menu .active {
+nav a:hover {
   color: orange;
 }
 
@@ -33,37 +34,57 @@ body {
 .card {
   background: white;
   padding: 20px;
-  margin: 20px auto;
-  width: 80%;
+  margin: 30px auto;
+  width: 320px;
   border-radius: 10px;
 }
 
-/* TABELA */
-table {
-  margin: 20px auto;
-  border-collapse: collapse;
-  width: 70%;
-  background: white;
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
-th, td {
-  border: 1px solid #000;
+/* LABEL */
+label {
+  text-align: left;
+  font-weight: bold;
+}
+
+/* CAMPOS */
+select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* BOTÃO */
+button {
   padding: 10px;
-}
-
-th {
   background: orange;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
 }
 
-/* DESTAQUE TOP 3 */
-tr:nth-child(2) {
-  background: gold;
+button:hover {
+  background: darkorange;
 }
 
-tr:nth-child(3) {
-  background: silver;
+/* LINK */
+a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
 }
 
-tr:nth-child(4) {
-  background: #cd7f32; /* bronze */
+a:hover {
+  color: orange;
+}
+
+/* MENSAGEM */
+p {
+  font-weight: bold;
 }

@@ -1,44 +1,53 @@
 body {
-  font-family: Arial;
+  font-family: Arial, sans-serif;
+  margin: 0;
   background: #f4f4f4;
   text-align: center;
-  margin: 0;
 }
 
-/* MENU */
-.menu {
+/* HEADER */
+header {
   background: #222;
+  color: white;
   padding: 15px;
 }
 
-.menu ul {
-  list-style: none;
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  margin: 0;
-  padding: 0;
-}
-
-.menu a {
-  text-decoration: none;
-  color: white;
+.logo {
+  font-size: 22px;
   font-weight: bold;
-  transition: 0.3s;
+  margin-bottom: 10px;
 }
 
-.menu a:hover,
-.menu .active {
+/* MENU */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
   color: orange;
 }
 
-/* SEÇÕES */
+/* TÍTULO */
+h1 {
+  margin: 20px 0;
+}
+
+/* CARDS */
 .card {
-  background: #fff;
+  background: white;
   padding: 20px;
-  margin: 20px auto;
+  margin: 25px auto;
   width: 80%;
   border-radius: 10px;
+}
+
+/* TEXTO */
+p {
+  max-width: 800px;
+  margin: 10px auto;
 }
 
 /* MODALIDADES */
@@ -51,7 +60,7 @@ body {
 
 .item {
   background: #ddd;
-  padding: 15px;
+  padding: 15px 20px;
   border-radius: 10px;
   font-weight: bold;
   transition: 0.3s;
@@ -62,18 +71,37 @@ body {
   color: white;
 }
 
+/* CRONOGRAMA */
+.cronograma {
+  background: white;
+  padding: 20px;
+  margin: 25px auto;
+  width: 80%;
+  border-radius: 10px;
+}
+
 /* TABELA */
 table {
-  margin: 20px auto;
-  border-collapse: collapse;
   width: 70%;
+  margin: 15px auto;
+  border-collapse: collapse;
 }
 
 th, td {
-  border: 1px solid #000;
+  border: 1px solid #ccc;
   padding: 10px;
 }
 
 th {
   background: orange;
+  color: white;
+}
+
+/* LINHAS */
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tr:hover {
+  background: #ffe0b3;
 }

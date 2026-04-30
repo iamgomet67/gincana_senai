@@ -1,9 +1,9 @@
 <?php
 $classificacao = [
-    ["turma" => "2° EM", "pontos" => 7],
-    ["turma" => "1° EM", "pontos" => 4],
-    ["turma" => "9° ANO", "pontos" => 2],
-    ["turma" => "3° EM", "pontos" => 1]
+    ["turma" => "2° EM", "pontos" => 0],
+    ["turma" => "1° EM", "pontos" => 0],
+    ["turma" => "9° ANO", "pontos" => 0],
+    ["turma" => "3° EM", "pontos" => 0]
 ];
 
 /* ORGANIZA */
@@ -22,14 +22,14 @@ usort($classificacao, function($a, $b){
 </head>
 <body>
 
-    <img src="img/Circuito SENAI.png" alt="Banner Circuito SENAI" class="top-banner">
+    
 
     <header>
         <div class="logo"> Circuito SENAI</div>
         <nav>
           <a href="index.html">início</a>
     <a href="index.html#sobre">Sobre</a>
-    <a href="index.html#modalidades">Modalidades</a>
+   
     <a href="index.html#cronograma">Cronograma</a>
     <a href="jogos.php">Cadastrar Jogos</a>
     <a href="classificacao.php">Classificação</a>
@@ -81,7 +81,7 @@ if (file_exists("jogos.json")) {
             $ganhador = $jogo["vencedor"];
 
             if (isset($pontos[$ganhador])) {
-                $pontos[$ganhador]+1;
+                $pontos[$ganhador]=+1;
             }
         }
     }

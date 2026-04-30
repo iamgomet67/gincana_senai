@@ -7,15 +7,16 @@
 </head>
 <body>
 
-<nav class="menu">
-  <ul>
-    <li><a href="index.html" class="active">Início</a></li>
-    <li><a href="index.php#sobre">Sobre</a></li>
-    <li><a href="index.php#modalidades">Modalidades</a></li>
-    <li><a href="jogos.php">Cadastrar Jogos</a></li>
-    <li><a href="classificacao.php">Classificação</a></li>
-  </ul>
-</nav>
+<header>
+        <div class="logo"> Circuito SENAI</div>
+        <nav>
+    <a href="index.html">início</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#cronograma">Cronograma</a>
+    <a href="jogos.php">Cadastrar Jogos</a>
+    <a href="classificacao.php">Classificação</a>
+        </nav>
+    </header>
 
 <section class="card">
 <h1>Cadastrar Jogo</h1>
