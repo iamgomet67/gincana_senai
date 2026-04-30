@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  text-align: center;
+}
+
+/* MENU */
+.menu {
+  background: #222;
+  padding: 15px;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu a:hover,
+.menu .active {
+  color: orange;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  margin: 25px auto;
+  width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* TÍTULOS */
+h1, h2 {
+  color: #333;
+}
+
+/* TABELA */
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 70%;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+th {
+  background: orange;
+  color: white;
+}
+
+/* LINHAS */
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tr:hover {
+  background: #ffe0b3;
+}
+
+/* 🥇🥈🥉 TOP 3 */
+table tr:nth-child(2) {
+  background: gold;
+  font-weight: bold;
+}
+
+table tr:nth-child(3) {
+  background: silver;
+  font-weight: bold;
+}
+
+table tr:nth-child(4) {
+  background: #cd7f32;
+  color: white;
+  font-weight: bold;
+}
